@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookCorner</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            background-color: skyblue;
+            width:100%;
+            height: 100vh;
+
+        }
+        .container{
+             height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            align-content: center;
+        }
+            /*LEFT SIDE*/
+        .left{
+            background-color: blue;
+            width: 400px;
+            height: 300px;
+            display: flex;
+            flex-direction:column ;
+            border-top-left-radius: 50px;
+            border-bottom-left-radius: 50px;
+            color: white;
+            gap: 10px;
+            text-align: center;
+            padding: 20px;
+           
+             
+            
+        }
+
+        .left h1{
+            padding:20px;
+        }
+
+        .emoji{
+            background-color: yellow;
+            border-radius: 50%;
+            width: 70px;
+            height: 72px;
+            padding:20px;
+            margin:50px auto;
+           
+            
+        }
+
+
+        /* RIGHT BOX*/
+        .right{
+            background-color: white;
+            width: 400px;
+            height: 300px;
+            display: flex;
+            flex-direction:column ;
+            border-top-right-radius: 50px;
+            border-bottom-right-radius: 50px;
+            color: black;
+            gap: 10px;
+            text-align: center;
+            padding: 20px;
+        }
+        .small{ 
+            margin-top: 10px;
+            background-color: green;
+            border-radius: 5px;
+            padding: 5px;
+
+        }
+
+        .big{
+            background-color: aquamarine;
+            border-radius: 10px;
+            padding: 10px;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- left side -->
+
+        <section class="left">
+            <h1>BookCorner</h1>
+            <p>Your Reading Haven</p>
+            <p class="emoji">📚</p>
+        </section>
+
+        <!-- right side -->
+
+        <section class="right">
+            <h2>Our Services</h2>
+            <article class="small">New & Used Books</article>
+            <article class="small">Reading Corner Cafe</article>
+            <article class="small">Book Club Events</article>
+            <article class="big">
+                <h1><strong>Visit Our Store</strong></h1>
+                <h4>456 Library Avenue</h4>
+            </article>
+        </section>
+    </div>
+</body>
+</html>
+
